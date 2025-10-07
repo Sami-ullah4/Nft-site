@@ -1,0 +1,37 @@
+/* Import fonts */
+@import url("https://fonts.googleapis.com/css2?family=Libertinus+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Roboto+Slab:wght@100..900&display=swap");
+
+/* Import Tailwind (v4 way, single import) */
+@import "tailwindcss";
+
+/* Reusable button */
+@layer components {
+  .btn {
+    @apply bg-red-500 py-3 px-8 text-white font-semibold rounded-lg hover:bg-red-600 transition duration-300;
+  }
+}
+
+/* Custom theme vars */
+@theme {
+  --color-purple: #7879f1;
+  --color-indigo: #13082a;
+  --color-light_purple: #9f8fc1;
+  --radius-sr: 10px;
+}
+
+/* Scrollbar utility */
+@layer utilities {
+  .scroll-hidden {
+    -ms-overflow-style: none;  
+    scrollbar-width: none;     
+  }
+
+  .scroll-hidden::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* Global styles */
+body {
+  font-family: "Noto Sans", sans-serif;
+}
